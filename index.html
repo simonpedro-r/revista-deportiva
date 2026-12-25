@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revista Minuto 91</title>
+<meta name="claude:search" content="Revista digital deportiva semanal en español, número del 19 al 25 de diciembre de 2026. Se lee como una revista: portada ilustrada con un balón en la red, menú que sigue la lectura, repetición de la final gol a gol, reportaje principal, tablas de LaLiga y Premier League, campeones, boxeo, NFL, béisbol y agenda de Navidad. Amarillo, azul marino y rojo, con enlaces a las fuentes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Saira+Extra+Condensed:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1238);--ink:light-dark(#0d1a4f,#f1f3ff);--line:light-dark(#0d1a4f33,#f1f3ff33);--link:light-dark(#b3122b,#ffd21f);--bar:light-dark(#0d1a4f,#ffd21f);--sun:#ffd21f;--navy:#0d1a4f;--red:#d3172f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:48px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.name,.big{font-family:"Saira Extra Condensed","Arial Narrow",Impact,sans-serif;font-weight:800;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,5.4vw,56px)}h3{font-size:30px}
+p{margin:14px 0 0;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.src{font-size:14px}
+.lead{font-size:19px}
+
+.cover{background:var(--sun);color:var(--navy);position:relative;overflow:hidden}
+.mast{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:4px 24px;padding:18px max(5vw,16px) 0;position:relative;z-index:1}
+.name{font-size:clamp(64px,13vw,150px);line-height:.82}
+.mast p{margin:0;font-weight:600;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(620px,76vh)}
+.hero>div{padding:32px 0 36px max(5vw,16px);align-self:end;position:relative;z-index:1}
+.hero h1{font-size:clamp(42px,6.2vw,76px)}
+.hero p{max-width:38ch;font-weight:600}
+#ball{width:100%;height:100%;min-height:340px;display:block}
+nav{background:var(--navy);position:sticky;top:0;z-index:5}
+nav div{display:flex;overflow-x:auto;padding:0 max(5vw,16px);gap:28px}
+nav a{flex:none;color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:48px}
+nav a:hover{text-decoration:underline}
+nav a[aria-current]{color:var(--sun);box-shadow:inset 0 -4px var(--sun)}
+button{font:600 16px "Libre Franklin",Arial,sans-serif;min-height:44px;padding:0 20px;margin:4px 0 16px;border:0;background:var(--bar);color:var(--bg);cursor:pointer}
+button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.goal.off{visibility:hidden}
+@media(prefers-reduced-motion:no-preference){.goal i{transition:width .5s}html{scroll-behavior:smooth}}
+
+.goal{display:grid;grid-template-columns:52px minmax(0,1fr) 54px;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.goal b{font-variant-numeric:tabular-nums}
+.goal .big{font-size:30px;text-align:right}
+.goal i{display:block;height:9px;margin-top:4px;background:var(--bar)}
+.goal i+i{background:light-dark(#8d95b8,#7f8bc4)}
+.goal span{font-size:15px}
+.key{font-size:14px;margin-bottom:12px}
+
+table{border-collapse:collapse;width:100%;margin-top:18px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 6px;text-align:right;border-top:1px solid var(--line)}
+th{font-size:14px;font-weight:600;border:0}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child{font-weight:700}
+
+.sun{background:var(--sun);color:var(--navy)}.sun a{color:var(--navy)}
+.navy{background:var(--navy);color:#fff}.navy a{color:var(--sun)}
+.red{background:var(--red);color:#fff}.red a{color:#fff}
+.big{font-size:clamp(90px,15vw,190px);line-height:.85;display:block}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:center}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,52px);margin-top:32px}
+.three article{border-top:3px solid currentColor;padding-top:16px}
+dl{margin:14px 0 0}dl div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid #ffffff44}
+dt{font-weight:700}dd{margin:0}
+footer p{font-size:14px;max-width:90ch}
+@media(max-width:820px){.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){.two,.split,.hero{grid-template-columns:minmax(0,1fr)}.hero{min-height:0}.hero>div{padding:0 16px 28px}#ball{height:320px;min-height:0;order:-1}.mast{padding-top:14px}}
+</style>
+</head>
+<body>
+<header class="cover">
+  <div class="mast"><div class="name">Minuto 91</div><p>Número 1<br>19 al 25 de diciembre de 2026</p></div>
+  <div class="hero">
+    <div>
+      <h1>El título llegó cuando ya no quedaba tiempo</h1>
+      <p>América Femenil dejó escapar tres goles de ventaja, volvió en los últimos minutos y ya es bicampeón de México.</p>
+    </div>
+    <svg id="ball" role="img" aria-label="Ilustración de un balón que hunde la red de una portería"></svg>
+  </div>
+</header>
+<nav aria-label="Secciones"><div>
+  <a href="#portada">En portada</a><a href="#europa">Ligas de Europa</a><a href="#boxeo">Boxeo</a><a href="#campeones">Campeones</a><a href="#breves">NFL, béisbol y fichajes</a><a href="#agenda">Agenda de Navidad</a>
+</div></nav>
+
+<main>
+<section class="band" id="portada"><div class="in two">
+  <div>
+    <h2>América 3, Rayadas 3: una final que se jugó dos veces</h2>
+    <p class="lead">El América llegó a la vuelta con un 4-2 a favor. Cuando Geyse Ferreira marcó antes del descanso, la final del Apertura 2026 parecía resuelta.</p>
+    <p>No lo estaba. Alice Soto hizo dos goles en poco más de un minuto y Rayadas se fue al vestuario ganando el partido. En el 72, Valeria del Campo cabeceó el 3-1 de la noche y dejó la serie empatada a cinco.</p>
+    <p>La respuesta fue inmediata. Scarlett Camberos devolvió la ventaja en el 87. Priscila Flor da Silva, que había entrado desde el banquillo, cerró un contragolpe en el 90+1. El global quedó en 7-5.</p>
+    <p>Es la cuarta estrella del club y la segunda consecutiva, porque también había vencido a Monterrey en la final del Clausura 2026. Lo celebraron 74.095 personas en el Estadio Banorte, récord de la liga según El Economista.</p>
+    <p class="src">Fuentes: <a href="https://www.elfinanciero.com.mx/deportes/2026/12/22/rayadas-vs-america-quienes-son-las-campeonas-del-apertura-2026-liga-mx-femenil/">El Financiero</a>, <a href="https://lasfutbolistas.com/america-rayadas-cronica-final-vuelta-campeonas-apertura-2026-liga-mx-femenil/">Las Futbolistas</a></p>
+  </div>
+  <div>
+    <h3>Así se movió el global</h3>
+    <p class="key">Barra superior, América. Barra inferior, Rayadas. Martes 22 de diciembre.</p>
+    <button id="replay" type="button">Repetir la final gol a gol</button>
+    <div id="goals"></div>
+  </div>
+</div></section>
+
+<section class="band sun" id="europa"><div class="in">
+  <div class="split">
+    <span class="big">17 de 18</span>
+    <div>
+      <h2>El Barça ha ganado casi todo y se va de vacaciones líder</h2>
+      <p>Raphinha necesitó cinco minutos para marcar dos goles a la Real Sociedad. Gerard Martín fue expulsado antes del descanso, pero Cancelo hizo el 3-0 con diez jugadores. Son 12 victorias seguidas en todas las competiciones.</p>
+      <p>El Real Madrid respondió con otro 3-0 en Riazor ante el Deportivo, con dos goles de Mbappé y uno de Bellingham. Sigue a ocho puntos.</p>
+    </div>
+  </div>
+</div></section>
+<section class="band"><div class="in two">
+  <div>
+    <h3>LaLiga</h3>
+    <table><thead><tr><th>Equipo</th><th>PJ</th><th>Goles</th><th>Pts</th></tr></thead><tbody id="esp"></tbody></table>
+    <p>Raphinha encabeza la tabla de goleadores con 24. Mbappé lleva 17.</p>
+    <p class="src">Fuentes: <a href="https://www.espn.com/soccer/standings/_/league/esp.1">ESPN</a>, <a href="https://www.beinsports.com/es-us/football/la-liga/articles/todos-los-goles-barcelona-vs-real-sociedad-laliga-2026-12-19">beIN Sports</a>, <a href="https://www.espn.com/soccer/match/_/gameId/401882763">Deportivo-Madrid</a>, <a href="https://en.wikipedia.org/wiki/2026%E2%80%9327_La_Liga">goleadores</a></p>
+  </div>
+  <div>
+    <h3>Premier League</h3>
+    <table><thead><tr><th>Equipo</th><th>PJ</th><th>Goles</th><th>Pts</th></tr></thead><tbody id="eng"></tbody></table>
+    <p>El Arsenal ganó 3-2 al Manchester United, que es último con 11 puntos. El City venció con dos goles de Haaland y el Liverpool superó 2-1 al Tottenham con doblete de Gakpo.</p>
+    <p class="src">Fuentes: <a href="https://unitel.bo/noticias/agencias/resultados-y-clasificacion-de-la-premier-league-KE25657195">AFP en Unitel</a>, jornada 16, y <a href="https://esferanoticias.mx/2026/12/21/resumen-deportivo-del-fin-de-semana-18-al-21-de-diciembre-de-2026/">Esfera Noticias</a></p>
+  </div>
+</div></section>
+
+<section class="band red" id="boxeo"><div class="in split">
+  <div>
+    <h2>Doumbé noquea a Jake Paul a un segundo de la campana</h2>
+    <p>Un golpe de izquierda al final del sexto asalto terminó el combate estelar de Nochebuena en Dubái. Era la segunda pelea de Cédric Doumbé como boxeador profesional. Venía del kickboxing, donde fue campeón mundial.</p>
+  </div>
+  <div>
+    <p>Paul no subía al ring desde diciembre de 2025, cuando Anthony Joshua le rompió la mandíbula. Suma dos derrotas seguidas y había prometido retirarse si perdía. Después dijo que piensa volver.</p>
+    <p>En la misma velada, Chantelle Cameron ganó por puntos la revancha contra Mikaela Mayer y conservó sus títulos mundiales de las 154 libras.</p>
+    <p class="src">Fuentes: <a href="https://www.espn.com/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis">ESPN</a>, <a href="https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi">Al Jazeera</a>, <a href="https://hypebeast.com/2026/12/cedric-doumbe-knocks-out-jake-paul-sixth-round-dubai-ksi">Hypebeast</a></p>
+  </div>
+</div></section>
+
+<section class="band" id="campeones"><div class="in">
+  <h2>Un sábado con dos campeones</h2>
+  <div class="two" style="margin-top:28px">
+    <article>
+      <h3>Once Caldas gana su primera Copa Colombia</h3>
+      <p>Dayro Moreno, a los 41 años, marcó el 1-0 al América de Cali que igualó la serie en Manizales. En los penales, Juan Pablo Patiño convirtió el definitivo para el 4-3.</p>
+      <p>El club llevaba 16 años sin levantar un título. La copa le da además un lugar en la Sudamericana 2027.</p>
+      <p class="src">Fuentes: <a href="https://www.infobae.com/colombia/deportes/2026/12/19/once-caldas-vs-america-en-vivo-la-gran-final-de-la-copa-betplay-minuto-a-minuto-del-partido-en-palogrande/">Infobae</a>, <a href="https://futbolete.com/no-todo-es-futbol/dayro-morence-once-caldas-copa-colombia-2026/1012852">Futbolete</a></p>
+    </article>
+    <article>
+      <h3>Olimpia llega a 41 ligas en Honduras</h3>
+      <p>Edwin Rodríguez hizo los dos goles del 2-1 al Marathón, para un global de 3-2 en la final del Apertura.</p>
+      <p>El desenlace fue largo. Nicolás Messiniti descontó en el minuto 95 y tuvo después un penal para empatar la serie. Lo detuvo el portero Edwin Menjívar.</p>
+      <p class="src">Fuentes: <a href="https://proceso.hn/olimpia-busca-su-titulo-41-y-marathon-su-decima-corona-en-la-final-del-futbol-de-honduras/">Proceso Digital</a>, <a href="https://www.clarosports.com/centroamerica/futbol-cenam/olimpia-vs-marathon-en-vivo-la-liga-de-honduras-2026-resultado-y-goles-de-la-final-de-vuelta/">Claro Sports</a></p>
+    </article>
+  </div>
+</div></section>
+
+<section class="band sun" id="breves"><div class="in">
+  <h2>También fue noticia</h2>
+  <div class="three">
+    <article><h3>NFL: Houston gana en el último minuto</h3>
+      <p>C.J. Stroud encontró a Marvin Harrison Jr. con un pase de 29 yardas y los Texans vencieron 17-13 a los Eagles en Filadelfia. Ambos equipos ya estaban eliminados.</p>
+      <p class="src"><a href="https://www.philadelphiaeagles.com/news/game-recap-texans-vs-eagles-nfl-week-16-2026-thursday-night-football-christmas-eve">Philadelphia Eagles</a></p></article>
+    <article><h3>Béisbol: la MLB sigue cerrada</h3>
+      <p>El cierre patronal empezó el 2 de diciembre y tiene congelados fichajes y traspasos. El choque de fondo es el tope salarial que piden los dueños. El día 23, la liga respondió por carta a los congresistas demócratas que le exigían explicaciones.</p>
+      <p class="src"><a href="https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/">CBS Sports</a></p></article>
+    <article><h3>Fichajes: Richarlison se va a Turquía</h3>
+      <p>El Trabzonspor anunció el jueves al delantero brasileño, de 29 años, que deja el Tottenham. Cobrará seis millones de euros por temporada.</p>
+      <p class="src"><a href="https://www.biobiochile.cl/noticias/deportes/futbol-internacional/notas-futbol-internacional/2026/12/24/trabzonspor-ficha-a-richarlison-hara-dupla-con-mohamed-salah-y-tottenham-lo-despidio-en-grande.shtml">BioBioChile</a></p></article>
+  </div>
+</div></section>
+
+<section class="band navy" id="agenda"><div class="in">
+  <h2>Ocho partidos para el día de Navidad</h2>
+  <p>Viernes 25 de diciembre, hora del este de Estados Unidos, la misma de Colombia y Perú. Al cierre de esta edición la jornada seguía en juego, por eso no publicamos marcadores.</p>
+  <div class="two" style="margin-top:28px">
+    <div><h3>NBA</h3><dl id="nba"></dl><p>LeBron James vuelve a Los Ángeles, ahora como rival. En Nueva York se repite la última final, que ganaron los Knicks.</p></div>
+    <div><h3>NFL</h3><dl id="nfl"></dl><p>El Bills-Broncos cruza a dos de los mejores balances de la temporada: 12-2 y 11-3 antes del partido.</p></div>
+  </div>
+  <p class="src">Fuentes: <a href="https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights">NBA</a>, <a href="https://www.espn.com/nfl/scoreboard">ESPN</a>, <a href="https://www.yardbarker.com/nfl/articles/nfl_christmas_day_games_every_result_and_what_the_history_says_about_2026/s1_17668_44727743">Yardbarker</a></p>
+</div></section>
+</main>
+<footer class="band"><div class="in"><div class="name" style="font-size:44px">Minuto 91</div><p>Edición cerrada el 25 de diciembre de 2026. Textos redactados con IA a partir de las fuentes enlazadas en cada nota. Las crónicas difieren en un minuto al fechar el primer gol del América; aquí usamos el 41.</p></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
